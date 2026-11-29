@@ -1,8 +1,8 @@
 # Priorcase examples
 
 [Priorcase](https://priorcase.com) answers one question: when has this happened before, and what
-followed? You give it a market moment and it returns the past moments whose price shape most
-resembles it, each with what was knowable at that moment and the path that actually followed. It
+followed? You give it a market moment and it returns the past moments most
+like it, each with what was knowable at that moment and the path that actually followed. It
 also holds the recurring events — every CPI release, every FOMC statement, every jobless claims
 report — and returns all of them with the outcome of each.
 
